@@ -1,0 +1,15 @@
+// Static invitation at huselabs.az/murad-lale/. Deploy: sh cloudflare/deploy.sh
+// Everything is served as static assets; worker.js runs only for the cover video, to answer iPhone Range requests.
+{
+  "name": "murad-lale",
+  "compatibility_date": "2026-12-03",
+  "main": "worker.js",
+  "assets": {
+    "directory": "./site",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "run_worker_first": ["/murad-lale/assets/*.mp4"]
+  },
+  "routes": [{ "pattern": "huselabs.az/murad-lale*", "zone_name": "huselabs.az" }],
+  "workers_dev": false
+}
