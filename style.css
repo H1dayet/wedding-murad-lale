@@ -206,6 +206,10 @@ body:not(.revealed) .scroll-cue { visibility: hidden; }
 
 /* ---------- Closing: back out into the scene ---------- */
 .closing { min-height: 100svh; padding: 15svh 22px 0; overflow: hidden; }
+/* wreath with «Təşəkkürlər» written in the middle of the ring */
+.wreath { position: relative; width: min(88vw, 400px); aspect-ratio: 930 / 920; }
+.wreath > img { width: 100%; height: 100%; }
+.wreath-text { position: absolute; inset: 20%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
 .closing-wreath { margin: 0 auto; width: min(88vw, 380px); }
 .closing-wreath .wreath-text { inset: 24% 22%; }
 .thanks { font: 400 clamp(2rem, 9.6vw, 2.6rem)/1.1 var(--script); color: var(--teal); white-space: nowrap; }
